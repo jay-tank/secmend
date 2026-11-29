@@ -9,7 +9,7 @@ description = "Find leaked secrets and get an exact, AI-generated remediation pl
 readme = "README.md"
 license = { text = "MIT" }
 authors = [{ name = "Jay Tank", email = "tankjai24@gmail.com" }]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = ["rich>=13.0"]
 keywords = ["secrets", "security", "devsecops", "ai", "llm", "git", "remediation", "gitleaks", "credentials"]
 classifiers = [

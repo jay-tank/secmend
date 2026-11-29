@@ -3,7 +3,7 @@
 > Find leaked secrets in your code — and get an exact, AI-generated remediation playbook to revoke, rotate, and scrub them from git history.
 
 [![CI](https://github.com/jay-tank/secmend/actions/workflows/ci.yml/badge.svg)](https://github.com/jay-tank/secmend/actions/workflows/ci.yml)
-[![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 Most secret scanners stop at **detection** — they tell you a key leaked and leave
